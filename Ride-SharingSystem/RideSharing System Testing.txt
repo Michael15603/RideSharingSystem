@@ -1,0 +1,22 @@
+Testcase 1 : 
+
+create vehicle
+create driver with this vehicle 
+create a rider
+create a singleton mediator
+register / the driver to the mediator
+create a destination
+set currentlocation for driver and rider 
+create a ride request through the rider (dest , triptype)
+handle the request by the mediator
+	
+	// mini- testcase :
+		-start the ride -> no active ride to start
+
+request is changed into an active ride
+driver start the trip 
+  	// mini - testcase :
+		-complete before starting -> error handling
+driver end the trip after time
+
+
